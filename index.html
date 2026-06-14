@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriTech</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar" id="nav">
+    <div class="box row">
+      <a href="#home" class="logo">AgriTech<span>.</span></a>
+      <button class="menu" id="bar"><span></span><span></span><span></span></button>
+      <nav class="links" id="box">
+        <a href="#home" class="item">Home</a>
+        <a href="#about" class="item">About</a>
+        <a href="#crops" class="item">Crops</a>
+        <a href="#contact" class="item">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero row">
+    <div>
+      <h1>Sustainable Farming</h1>
+      <p>Optimizing agricultural outputs while protecting regional ecosystems.</p>
+      <a href="#crops" class="btn">Our Crops</a>
+    </div>
+  </section>
+
+  <section id="about" class="box">
+    <h2>Rooted In Excellence</h2>
+    <p>We blend tradition with ecological data science to protect soil vitality.</p>
+  </section>
+
+  <section id="crops" class="grey">
+    <div class="box">
+      <h2>Grown Responsibly</h2>
+      <div class="grid">
+        <div class="card"><h3>🌽 Grains</h3><p>Non-GMO wheat grown via regenerative metrics.</p></div>
+        <div class="card"><h3>🥑 Fruits</h3><p>High-yield crops managed by automated drip lines.</p></div>
+        <div class="card"><h3>🌿 Herbs</h3><p>Medicinal raw botanicals raised indoor environments.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="dark">
+    <h2>Partner With Us</h2>
+    <form onsubmit="event.preventDefault(); alert('Sent!');">
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Message" rows="3" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer><p>&copy; 2026 AgriTech Systems.</p></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriTech - Sustainable Farming Solutions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar" id="nav">
+    <div class="box row">
+      <a href="#home" class="logo">AgriTech<span>.</span></a>
+      <button class="menu" id="bar" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="links" id="box">
+        <a href="#home" class="item">Home</a>
+        <a href="#about" class="item">About</a>
+        <a href="#crops" class="item">Crops</a>
+        <a href="#contact" class="item">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero row">
+    <div>
+      <h1>Sustainable Farming</h1>
+      <p>Optimizing agricultural outputs while protecting regional ecosystems.</p>
+      <a href="#crops" class="btn">Our Crops</a>
+    </div>
+  </section>
+
+  <section id="about" class="box">
+    <h2>Rooted In Excellence</h2>
+    <p>We blend tradition with ecological data science to protect soil vitality and maximize yields through regenerative farming practices.</p>
+    <div class="stats">
+      <div class="stat-card">
+        <h3>50K+</h3>
+        <p>Acres Managed</p>
+      </div>
+      <div class="stat-card">
+        <h3>98%</h3>
+        <p>Sustainability Rate</p>
+      </div>
+      <div class="stat-card">
+        <h3>2.5M</h3>
+        <p>Tons Produced</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="crops" class="grey">
+    <div class="box">
+      <h2>Grown Responsibly</h2>
+      <div class="grid" id="cropsContainer">
+        <!-- Crops loaded dynamically from API -->
+        <div class="card"><h3>🌽 Grains</h3><p>Loading...</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features-section">
+    <div class="box">
+      <h2>Why Choose AgriTech?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Data-Driven</h3>
+          <p>Real-time analytics and insights for optimal crop management</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌍</div>
+          <h3>Eco-Friendly</h3>
+          <p>100% sustainable practices protecting our environment</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚀</div>
+          <h3>High Yield</h3>
+          <p>Advanced techniques delivering maximum productivity</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💰</div>
+          <h3>Cost Effective</h3>
+          <p>Reduce expenses while increasing profitability</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials-section">
+    <div class="box">
+      <h2>What Our Clients Say</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="rating">⭐⭐⭐⭐⭐</div>
+          <p>"AgriTech transformed our farming operations. We've seen a 40% increase in yield!"</p>
+          <h4>- John Farmer, Iowa Farms</h4>
+        </div>
+        <div class="testimonial-card">
+          <div class="rating">⭐⭐⭐⭐⭐</div>
+          <p>"The sustainability practices are excellent. Great for the environment and profit!"</p>
+          <h4>- Sarah Green, Eco Harvest</h4>
+        </div>
+        <div class="testimonial-card">
+          <div class="rating">⭐⭐⭐⭐⭐</div>
+          <p>"Best investment we made. Customer support is outstanding!"</p>
+          <h4>- Mike Johnson, Valley Fields</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="newsletter" class="newsletter-section dark">
+    <div class="box">
+      <h2>Stay Updated</h2>
+      <p>Get latest farming tips and AgriTech updates delivered to your inbox</p>
+      <form id="newsletterForm" class="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit" class="btn">Subscribe</button>
+      </form>
+      <div class="newsletter-message" id="newsletterMessage"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="dark">
+    <h2>Partner With Us</h2>
+    <form id="contactForm" class="contact-form">
+      <div class="form-group">
+        <input type="text" id="name" placeholder="Your Name" required aria-label="Name">
+        <span class="error" id="nameError"></span>
+      </div>
+      <div class="form-group">
+        <input type="email" id="email" placeholder="Your Email" required aria-label="Email">
+        <span class="error" id="emailError"></span>
+      </div>
+      <div class="form-group">
+        <textarea id="message" placeholder="Your Message" rows="4" required aria-label="Message"></textarea>
+        <span class="error" id="messageError"></span>
+      </div>
+      <button type="submit" class="btn-submit">Send Message</button>
+      <div class="success-message" id="successMessage"></div>
+    </form>
+  </section>
+
+  <footer>
+    <div class="box footer-content">
+      <div class="footer-section">
+        <h4>AgriTech</h4>
+        <p>Leading sustainable farming solutions since 2020</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#crops">Products</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 AgriTech Systems. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
